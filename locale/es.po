@@ -113,3 +113,15 @@ msgstr "Usuario - Almacén"
 msgctxt "view:res.user:"
 msgid "Stock"
 msgstr "Logística"
+
+msgctxt "field:res.user,stock_warehouses_user:"
+msgid "Warehouses User"
+msgstr "Usuario de almacenes"
+
+msgctxt "model:res.user-stock_location,string:"
+msgid "User - Stock Location"
+msgstr "Usuario - Ubicación"
+
+msgctxt "model:res.user-warehouse,string:"
+msgid "User - Warehouse"
+msgstr "Usuario - Almacén"
